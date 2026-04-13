@@ -1,5 +1,5 @@
 #include <stdio.h>
-
+// so i will be using chatgpt for this project 
 int main() {
     float num1, num2;
     char op;
